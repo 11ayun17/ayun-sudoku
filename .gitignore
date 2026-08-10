@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.log
+.venv/
+venv/
+.env
+*.egg-info/
+dist/
+*.egg
+
+# Node / Vite
+node_modules/
+dist/
+npm-debug.log*
+*.local
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
